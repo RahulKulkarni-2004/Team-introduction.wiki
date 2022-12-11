@@ -1,12 +1,13 @@
-# Introduction to  team number 15 :  MYSTICAL CODERS!!
+# Introduction to  team I-15 :  MYSTICAL CODERS
+## We will be working on the project: WEED REMOVAL MACHINE.
        
-###  _The following data shows the members in our group and their details:_ 
-|Sr no.|Name|Address|Picture|Branch|
-|------|----|-------|-------|------|  
-|1| Rahul Kulkarni|Belgaum|![Rahul](https://user-images.githubusercontent.com/120194364/206890749-3bab3b82-86a3-4381-a6af-35a273cb95a8.png)| CS-AI |
-|2|Umarani Bharamnaikar|Belgaum| ![Uma-KLE](https://user-images.githubusercontent.com/120194364/206897525-28aa7e41-be0a-46a1-ac85-3552c0980256.jpg)| CS-AI|          
-|3| Vidya  Shidlihal| Pachapur|  ![Vidya-KLE](https://user-images.githubusercontent.com/120194364/206891412-8323d077-7042-4665-a80d-43f2cd051a3f.jpg)|E&E|
+###  _The following table shows the members in our group and their details:_ 
+|Serial number|Name|Picture|Branch|Address|Hobbies|
+|------|----|-------|-------|------|-------|  
+|1.| Rahul Kulkarni|![Rahul](https://user-images.githubusercontent.com/120194364/206904616-d76becde-6fcb-417e-b619-ecdddd4841cd.jpeg)| Computer Science -Artificialintelligence |Belgaum| Reading novels and books, Watching series & movies, music|
+|2.|Umarani Bharamnaikar| ![Uma-KLE](https://user-images.githubusercontent.com/120194364/206897525-28aa7e41-be0a-46a1-ac85-3552c0980256.jpg)|Computer Science - Artificial intelligence |Belgaum|          
+|3.| Vidya  Shidlihal| ![Vidya-KLE](https://user-images.githubusercontent.com/120194364/206891412-8323d077-7042-4665-a80d-43f2cd051a3f.jpg)|Electrical & Electronics| Pachapur|
 
-    
+  <img src="https://user-images.githubusercontent.com/120194364/206890749-3bab3b82-86a3-4381-a6af-35a273cb95a8.png" width="100">
 
  
