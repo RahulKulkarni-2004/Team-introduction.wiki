@@ -1,5 +1,5 @@
 # Introduction to our team!!
-###  Welcome to Keyboard Wizards. 
+###  _Welcome to Keyboard Wizards._ 
 |Sr no.|Name|Address|
 |------|----|-------|  
 1| Rahul Kulkarni|Belgaum| 
@@ -8,4 +8,4 @@
 
 
     
-     ![](github.com/RahulKulkarni-2004/Team-introduction/blob/main/HZXS4783.JPG?raw=true)
+    
