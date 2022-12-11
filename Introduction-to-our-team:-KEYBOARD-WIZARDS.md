@@ -1,4 +1,4 @@
-![](https://github.com/RahulKulkarni-2004/Team-introduction/blob/main/HZXS4783.JPG?raw=true)## Introduction to our team.
+# Introduction to our team!!
 |Sr no.|Name|Address|
 |------|----|-------|
 1| Rahul Kulkarni|Belgaum|
