@@ -8,6 +8,6 @@
 |2.|Umarani Bharamnaikar| ![Uma-KLE](https://user-images.githubusercontent.com/120194364/206897525-28aa7e41-be0a-46a1-ac85-3552c0980256.jpg)|Computer Science - Artificial intelligence |Belgaum|          
 |3.| Vidya  Shidlihal| ![Vidya-KLE](https://user-images.githubusercontent.com/120194364/206891412-8323d077-7042-4665-a80d-43f2cd051a3f.jpg)|Electrical & Electronics| Pachapur|
 
-  <img src="https://user-images.githubusercontent.com/120194364/206890749-3bab3b82-86a3-4381-a6af-35a273cb95a8.png" width="100">
+  <img src=![Rahul](https://user-images.githubusercontent.com/120194364/206904616-d76becde-6fcb-417e-b619-ecdddd4841cd.jpeg)" width="100">
 
  
