@@ -4,7 +4,7 @@
 ###  _The following table shows the members in our group and their details:_ 
 |Serial number|Name|Picture|Branch|Address|Hobbies|
 |------|----|-------|-------|------|-------|  
-|1.| Rahul Kulkarni|![Rahul](https://user-images.githubusercontent.com/120194364/206904616-d76becde-6fcb-417e-b619-ecdddd4841cd.jpeg)| Computer Science -Artificialintelligence |Belgaum| Reading novels and books, Watching series & movies, music|
+|1.| Rahul Kulkarni|![Rahul](https://user-images.githubusercontent.com/120194364/206904616-d76becde-6fcb-417e-b619-ecdddd4841cd.jpeg)| Computer Science -Artificialintelligence |Belgaum| Reading novels and books, Watching series & movies, listening to music|
 |2.|Umarani Bharamnaikar| ![Uma-KLE](https://user-images.githubusercontent.com/120194364/206897525-28aa7e41-be0a-46a1-ac85-3552c0980256.jpg)|Computer Science - Artificial intelligence |Belgaum|          
 |3.| Vidya  Shidlihal| ![Vidya-KLE](https://user-images.githubusercontent.com/120194364/206891412-8323d077-7042-4665-a80d-43f2cd051a3f.jpg)|Electrical & Electronics| Pachapur|
 
