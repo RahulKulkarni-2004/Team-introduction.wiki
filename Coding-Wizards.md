@@ -9,5 +9,6 @@
 |3.| Vidya  Shidlihal| ![Vidya-KLE](https://user-images.githubusercontent.com/120194364/206891412-8323d077-7042-4665-a80d-43f2cd051a3f.jpg)|Electrical & Electronics| Pachapur| Singing, Sketching| 
 
   <img src="https://user-images.githubusercontent.com/120194364/206904616-d76becde-6fcb-417e-b619-ecdddd4841cd.jpeg" width="100">
+![Uma-KLE](https://user-images.githubusercontent.com/120194364/206996492-6f718915-81a8-43ee-8d0a-bfafb0017c53.jpg)
 
- 
+ <img src="https://user-images.githubusercontent.com/120194364/206996492-6f718915-81a8-43ee-8d0a-bfafb0017c53.jpeg" width="100">
