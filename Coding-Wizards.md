@@ -1,4 +1,4 @@
-# Introduction to  team I-15 :  Coding Wizards
+# Introduction to  team I-15 :  _**Coding Wizards**_
 ## We will be working on the project: WEED REMOVAL MACHINE.
        
 ###  _The following table shows the members in our group and their details:_ 
